@@ -64,3 +64,12 @@ FR : Conserver les résultats scalaires any/all/majority dans le record final d�
 EN: Preserve scalar any/all/majority aggregation results in the final extraction record.
 
 ES: Conservar resultados escalares any/all/majority en registro final de extracción.
+
+
+## Mise à jour / Update / Actualización
+
+Réutilise les correspondances candidates dans la compilation et choisit le meilleur score fini en un seul passage. Les égalités conservent le premier résultat.
+
+Reuse candidate matches and scan finite probabilities once. Ties still retain the first answer.
+
+Reutilizar coincidencias de candidatos y recorrer una vez las probabilidades finitas. Los empates conservan la primera respuesta.
